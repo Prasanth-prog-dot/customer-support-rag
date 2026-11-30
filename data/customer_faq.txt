@@ -1,0 +1,28 @@
+# Customer Support Knowledge Base
+
+## Order Tracking
+Customers can track their orders using the tracking ID sent to their registered email or mobile number. Orders can also be tracked through the My Orders section on the website.
+
+## Order Cancellation
+Customers can cancel an order before it is shipped. Once an order is shipped, cancellation may not be possible. Customers should contact customer support for assistance.
+
+## Refund Policy
+Refunds are processed within 5 to 7 business days after the returned product is received and approved. Refunds are credited to the original payment method.
+
+## Return Policy
+Customers can return eligible products within 7 days of delivery. Products must be unused and in their original packaging.
+
+## Payment Methods
+Customers can pay using UPI, credit cards, debit cards, net banking, and supported digital wallets.
+
+## Delivery Time
+Standard delivery usually takes 3 to 5 business days. Remote locations may require additional delivery time.
+
+## Customer Support
+Customer support is available Monday to Saturday, from 9 AM to 6 PM. Customers can contact support through support@example.com.
+
+## Damaged Product
+If a customer receives a damaged product, they should contact customer support within 48 hours of delivery and provide photographs of the damaged item.
+
+## Change Delivery Address
+Customers can request an address change before the order is shipped. Address changes are not guaranteed after dispatch.
